@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arcade — Game Menu</title>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="dot"><svg viewBox="0 0 24 24" fill="#0e1116"><path d="M8 5v14l11-7z"/></svg></span>Arcade</a>
+    <nav class="nav"><a class="active" href="./">Games</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Pick a game. <span>Start playing.</span></h1>
+    <p>No sign-ups, no clutter. Just games that run in your browser.</p>
+  </section>
+
+  <div class="toolbar">
+    <label class="search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search games" autocomplete="off">
+    </label>
+    <div class="chips" id="chips"></div>
+  </div>
+
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty">No games match your search.</div>
+</main>
+
+<footer><div class="wrap"><span>© Arcade</span><span>Slope game by Y8 Games.</span></div></footer>
+<script src="js/games.js"></script>
+</body>
+</html>
