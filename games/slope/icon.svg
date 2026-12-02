@@ -1,0 +1,16 @@
+<svg viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1b2a4a"/></linearGradient>
+    <linearGradient id="tr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3ddc97"/><stop offset="1" stop-color="#0f6b4a"/></linearGradient>
+    <radialGradient id="bl" cx=".35" cy=".3"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#9fb4c9"/></radialGradient>
+  </defs>
+  <rect width="320" height="200" fill="url(#sk)"/>
+  <polygon points="140,70 180,70 300,200 20,200" fill="url(#tr)"/>
+  <g stroke="#0b1020" stroke-opacity=".35" stroke-width="1.5">
+    <line x1="150" y1="70" x2="90" y2="200"/><line x1="160" y1="70" x2="160" y2="200"/><line x1="170" y1="70" x2="230" y2="200"/>
+    <line x1="146" y1="95" x2="174" y2="95"/><line x1="138" y1="125" x2="182" y2="125"/><line x1="124" y1="165" x2="196" y2="165"/>
+  </g>
+  <polygon points="168,118 186,118 189,134 165,134" fill="#ff4d5e"/>
+  <polygon points="165,134 189,134 191,142 163,142" fill="#b82738"/>
+  <circle cx="150" cy="168" r="14" fill="url(#bl)"/>
+</svg>

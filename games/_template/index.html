@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example game</title>
+<style>
+  html,body{margin:0;height:100%;background:#0e1116;color:#e8edf3;font-family:system-ui,sans-serif;overflow:hidden}
+  #hud{position:fixed;top:14px;left:18px;font-weight:700}
+  #t{position:absolute;width:56px;height:56px;border-radius:50%;background:#00c2c2;cursor:pointer;box-shadow:0 0 0 6px rgba(0,194,194,.25)}
+</style>
+</head>
+<body>
+<div id="hud">Example game — click the circle! Score: <span id="s">0</span></div>
+<div id="t"></div>
+<script>
+  var s=0,t=document.getElementById('t');
+  function move(){t.style.left=Math.random()*(innerWidth-56)+'px';t.style.top=(60+Math.random()*(innerHeight-120))+'px'}
+  t.onclick=function(){document.getElementById('s').textContent=++s;move()};
+  move();
+</script>
+</body>
+</html>

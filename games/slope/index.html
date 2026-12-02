@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slope</title>
+<link rel="stylesheet" href="TemplateData/style.css">
+<script src="TemplateData/UnityProgress.js"></script>
+<script src="TemplateData/unityloader41.js"></script>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#231F20}
+  #gameContainer{position:fixed;inset:0}
+</style>
+</head>
+<body>
+<div class="webgl-content"><div id="gameContainer"></div></div>
+<script>
+  var gameInstance = UnityLoader.instantiate("gameContainer", "Build/slope.json", {
+    onProgress: UnityProgress,
+    Module: { onRuntimeInitialized: function () { UnityProgress(gameInstance, "complete"); } }
+  });
+</script>
+</body>
+</html>

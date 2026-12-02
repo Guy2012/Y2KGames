@@ -1,0 +1,10 @@
+{
+  "title": "Slope",
+  "description": "Roll down an endless neon slope. Dodge the red blocks and don't fall off.",
+  "tags": ["Arcade", "3D"],
+  "author": "Y8 Games",
+  "controls": [
+    { "action": "Steer left", "keys": ["←", "A"] },
+    { "action": "Steer right", "keys": ["→", "D"] }
+  ]
+}

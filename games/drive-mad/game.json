@@ -1,0 +1,10 @@
+{
+  "title": "Drive Mad",
+  "description": "Physics-based driving through crazy obstacle courses. Needs an internet connection to load.",
+  "tags": ["Driving", "Physics"],
+  "author": "Martin Magni (web port by Arham)",
+  "controls": [
+    { "action": "Gas", "keys": ["→", "D"] },
+    { "action": "Brake / reverse", "keys": ["←", "A"] }
+  ]
+}

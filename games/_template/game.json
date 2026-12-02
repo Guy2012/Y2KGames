@@ -1,0 +1,13 @@
+{
+  "title": "My Game",
+  "description": "One sentence about the game. Shows on the card and on the game page.",
+  "tags": ["Arcade"],
+  "author": "Your name",
+  "entry": "index.html",
+  "icon": "icon.png",
+  "aspect": "16/9",
+  "controls": [
+    { "action": "Move", "keys": ["←", "→"] },
+    { "action": "Jump", "keys": ["Space"] }
+  ]
+}
